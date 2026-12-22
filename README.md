@@ -1,3 +1,7 @@
+<p align="center">
+  <a href="https://raw.githubusercontent.com/engineeredbyahmed/engineeredbyahmed/main/Housing.png"><img src="https://raw.githubusercontent.com/engineeredbyahmed/engineeredbyahmed/main/Housing.png" alt="California housing price prediction" width="580"></a>
+</p>
+
 <h1 align="center">
 California Housing Price Prediction
 </h1>
